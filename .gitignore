@@ -22,3 +22,10 @@ Thumbs.db
 desktop.ini
 .DS_Store
 /3d
+
+# Raw uploads (zips + extracted originals) — web copies live in assets/
+*.zip
+_incoming/
+
+# Compressed site video is small enough to commit
+!assets/video/*.mp4

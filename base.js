@@ -1,356 +1,261 @@
-// =================== IMAGE LISTS ===================
-const churchImages = [
-  'assets/photos/church/DSC_0372.jpg',
-  'assets/photos/church/DSC_0374.jpg',
-  'assets/photos/church/DSC_0376.jpg',
-  'assets/photos/church/DSC_0379.jpg',
-  'assets/photos/church/DSC_0381.jpg',
-  'assets/photos/church/DSC_0385.jpg',
-  'assets/photos/church/DSC_0387.jpg',
-  'assets/photos/church/DSC_0388.jpg',
-  'assets/photos/church/DSC_0389.jpg',
-  'assets/photos/church/DSC_0391.jpg',
-  'assets/photos/church/DSC_0392.jpg',
-  'assets/photos/church/DSC_0393.jpg',
-  'assets/photos/church/DSC_0395.jpg',
-  'assets/photos/church/DSC_0397.jpg',
-  'assets/photos/church/DSC_0400.jpg',
-  'assets/photos/church/DSC_0402.jpg',
-  'assets/photos/church/DSC_0404.jpg',
-  'assets/photos/church/DSC_0406.jpg',
-  'assets/photos/church/DSC_0408.jpg',
-  'assets/photos/church/DSC_0409.jpg',
-  'assets/photos/church/DSC_0410.jpg',
-  'assets/photos/church/DSC_0411.jpg',
-  'assets/photos/church/DSC_0415.jpg',
-  'assets/photos/church/DSC_0416.jpg',
-  'assets/photos/church/DSC_0417.jpg'
-];
+// Generated from the files on disk: [filename, thumbWidth, thumbHeight]
+const PHOTO_SETS = {
+  outreach: { dir: 'assets/photos/nigeria-2026/', thumbs: 'assets/photos/nigeria-2026/thumbs/', files: [
+    ['outreach-01.jpg',520,371], ['outreach-02.jpg',520,347], ['outreach-03.jpg',520,347], ['outreach-04.jpg',520,416], ['outreach-05.jpg',520,347], ['outreach-06.jpg',520,347],
+    ['outreach-07.jpg',520,347], ['outreach-08.jpg',416,520], ['outreach-09.jpg',520,371], ['outreach-10.jpg',520,416], ['outreach-11.jpg',416,520], ['outreach-12.jpg',520,347],
+    ['outreach-13.jpg',416,520], ['outreach-14.jpg',520,347], ['outreach-15.jpg',416,520], ['outreach-16.jpg',347,520], ['outreach-17.jpg',520,416], ['outreach-18.jpg',520,347],
+    ['outreach-19.jpg',520,347], ['outreach-20.jpg',520,347], ['outreach-21.jpg',520,347], ['outreach-22.jpg',520,347], ['outreach-23.jpg',520,347], ['outreach-24.jpg',371,520],
+    ['outreach-25.jpg',520,347], ['outreach-26.jpg',520,371], ['outreach-27.jpg',520,416], ['outreach-28.jpg',347,520], ['outreach-29.jpg',371,520], ['outreach-30.jpg',520,416],
+  ]},
+  football: { dir: 'assets/photos/nigeria-2026/', thumbs: 'assets/photos/nigeria-2026/thumbs/', files: [
+    ['football-01.jpg',520,347], ['football-02.jpg',371,520], ['football-03.jpg',520,347], ['football-04.jpg',416,520], ['football-05.jpg',520,416], ['football-06.jpg',416,520],
+    ['football-07.jpg',520,347], ['football-08.jpg',416,520], ['football-09.jpg',520,347], ['football-10.jpg',520,347], ['football-11.jpg',520,347], ['football-12.jpg',520,347],
+    ['football-13.jpg',416,520], ['football-14.jpg',520,416], ['football-15.jpg',416,520], ['football-16.jpg',520,371], ['football-17.jpg',520,347], ['football-18.jpg',520,416],
+    ['football-19.jpg',371,520], ['football-20.jpg',520,416], ['football-21.jpg',520,416], ['football-22.jpg',520,416], ['football-23.jpg',520,416], ['football-24.jpg',520,371],
+    ['football-25.jpg',520,371], ['football-26.jpg',371,520], ['football-27.jpg',416,520], ['football-28.jpg',416,520], ['football-29.jpg',416,520], ['football-30.jpg',520,347],
+    ['football-31.jpg',520,347], ['football-32.jpg',416,520], ['football-33.jpg',371,520], ['football-34.jpg',520,416], ['football-35.jpg',416,520],
+  ]},
+  church: { dir: 'assets/photos/church/', thumbs: 'assets/photos/thumbs/church/', files: [
+    ['DSC_0372.jpg',520,416], ['DSC_0374.jpg',520,416], ['DSC_0376.jpg',520,416], ['DSC_0379.jpg',520,416], ['DSC_0381.jpg',520,372], ['DSC_0385.jpg',520,416],
+    ['DSC_0387.jpg',520,416], ['DSC_0388.jpg',520,416], ['DSC_0389.jpg',520,416], ['DSC_0391.jpg',520,372], ['DSC_0392.jpg',520,347], ['DSC_0393.jpg',520,416],
+    ['DSC_0395.jpg',520,347], ['DSC_0397.jpg',520,416], ['DSC_0400.jpg',520,347], ['DSC_0402.jpg',520,347], ['DSC_0404.jpg',520,372], ['DSC_0406.jpg',520,372],
+    ['DSC_0408.jpg',520,372], ['DSC_0409.jpg',520,347], ['DSC_0410.jpg',520,347], ['DSC_0411.jpg',520,372], ['DSC_0415.jpg',520,416], ['DSC_0416.jpg',520,347],
+    ['DSC_0417.jpg',520,347],
+  ]},
+  divine: { dir: 'assets/photos/divine/', thumbs: 'assets/photos/thumbs/divine/', files: [
+    ['DSC_0072.jpg',520,347], ['DSC_0074.jpg',520,347], ['DSC_0077.jpg',520,347], ['DSC_0078.jpg',520,347], ['DSC_0080.jpg',520,347], ['DSC_0081.jpg',520,347],
+    ['DSC_0083.jpg',520,347], ['DSC_0085.jpg',520,347], ['DSC_0086.jpg',520,347], ['DSC_0109.jpg',520,372], ['DSC_0115.jpg',520,347], ['DSC_0118.jpg',520,347],
+    ['DSC_0119.jpg',520,347], ['DSC_0120.jpg',520,347], ['DSC_0121.jpg',520,347], ['DSC_0122.jpg',520,347], ['DSC_0124.jpg',520,416], ['DSC_0126.jpg',520,347],
+    ['DSC_0128.jpg',520,416], ['DSC_0129.jpg',520,416], ['DSC_0131.jpg',520,416], ['DSC_0132.jpg',520,347], ['DSC_0134.jpg',520,347], ['DSC_0137.jpg',520,416],
+    ['DSC_0139.jpg',520,416], ['DSC_0149.jpg',520,416], ['DSC_0153.jpg',520,416], ['DSC_0156.jpg',520,416], ['DSC_0159.jpg',520,416], ['DSC_0164.jpg',520,372],
+    ['DSC_0165.jpg',520,372], ['DSC_0176.jpg',520,372], ['DSC_0178.jpg',520,372], ['DSC_0182.jpg',520,416], ['DSC_0185.jpg',520,416], ['DSC_0187.jpg',520,372],
+    ['DSC_0190.jpg',520,372], ['DSC_0195.jpg',520,347], ['DSC_0197.jpg',520,347], ['IMG_6061.jpg',520,347], ['IMG_6062.jpg',520,372], ['IMG_6064.jpg',520,347],
+    ['IMG_6065.jpg',520,347], ['IMG_6066.jpg',347,520], ['IMG_6067.jpg',520,347], ['IMG_6068.jpg',520,372], ['IMG_6069.jpg',520,347], ['IMG_6070.jpg',520,347],
+    ['IMG_6071.jpg',520,347], ['IMG_6072.jpg',520,347], ['IMG_6073.jpg',520,347], ['IMG_6074.jpg',520,347], ['IMG_6075.jpg',520,347], ['IMG_6078.jpg',520,416],
+    ['IMG_6088.jpg',520,416], ['IMG_6089.jpg',520,347], ['IMG_6090.jpg',520,347], ['IMG_6091.jpg',520,347], ['IMG_6102.jpg',520,347], ['IMG_6103.jpg',520,347],
+    ['IMG_6104.jpg',520,347], ['IMG_6105.jpg',520,372], ['IMG_6106.jpg',520,372], ['IMG_6107.jpg',520,347], ['IMG_6108.jpg',520,347], ['IMG_6121.jpg',520,347],
+    ['IMG_6122.jpg',520,416], ['IMG_6123.jpg',520,347], ['IMG_6124.jpg',520,416], ['IMG_6125.jpg',520,347], ['jml.jpg',520,390], ['mml.jpg',520,390],
+  ]},
+};
 
-const newDivineImages = [
-  'assets/photos/divine/DSC_0072.jpg',
-  'assets/photos/divine/DSC_0074.jpg',
-  'assets/photos/divine/DSC_0077.jpg',
-  'assets/photos/divine/DSC_0078.jpg',
-  'assets/photos/divine/DSC_0080.jpg',
-  'assets/photos/divine/DSC_0081.jpg',
-  'assets/photos/divine/DSC_0083.jpg',
-  'assets/photos/divine/DSC_0085.jpg',
-  'assets/photos/divine/DSC_0086.jpg',
-  'assets/photos/divine/DSC_0109.jpg',
-  'assets/photos/divine/DSC_0115.jpg',
-  'assets/photos/divine/DSC_0118.jpg',
-  'assets/photos/divine/DSC_0119.jpg',
-  'assets/photos/divine/DSC_0120.jpg',
-  'assets/photos/divine/DSC_0121.jpg',
-  'assets/photos/divine/DSC_0122.jpg',
-  'assets/photos/divine/DSC_0124.jpg',
-  'assets/photos/divine/DSC_0126.jpg',
-  'assets/photos/divine/DSC_0128.jpg',
-  'assets/photos/divine/DSC_0129.jpg',
-  'assets/photos/divine/DSC_0131.jpg',
-  'assets/photos/divine/DSC_0132.jpg',
-  'assets/photos/divine/DSC_0134.jpg',
-  'assets/photos/divine/DSC_0137.jpg',
-  'assets/photos/divine/DSC_0139.jpg',
-  'assets/photos/divine/DSC_0149.jpg',
-  'assets/photos/divine/DSC_0153.jpg',
-  'assets/photos/divine/DSC_0156.jpg',
-  'assets/photos/divine/DSC_0159.jpg',
-  'assets/photos/divine/DSC_0164.jpg',
-  'assets/photos/divine/DSC_0165.jpg',
-  'assets/photos/divine/DSC_0176.jpg',
-  'assets/photos/divine/DSC_0178.jpg',
-  'assets/photos/divine/DSC_0182.jpg',
-  'assets/photos/divine/DSC_0185.jpg',
-  'assets/photos/divine/DSC_0187.jpg',
-  'assets/photos/divine/DSC_0190.jpg',
-  'assets/photos/divine/DSC_0195.jpg',
-  'assets/photos/divine/DSC_0197.jpg',
-  'assets/photos/divine/IMG_6061.jpg',
-  'assets/photos/divine/IMG_6062.jpg',
-  'assets/photos/divine/IMG_6064.jpg',
-  'assets/photos/divine/IMG_6065.jpg',
-  'assets/photos/divine/IMG_6066.jpg',
-  'assets/photos/divine/IMG_6067.jpg',
-  'assets/photos/divine/IMG_6068.jpg',
-  'assets/photos/divine/IMG_6069.jpg',
-  'assets/photos/divine/IMG_6070.jpg',
-  'assets/photos/divine/IMG_6071.jpg',
-  'assets/photos/divine/IMG_6072.jpg',
-  'assets/photos/divine/IMG_6073.jpg',
-  'assets/photos/divine/IMG_6074.jpg',
-  'assets/photos/divine/IMG_6075.jpg',
-  'assets/photos/divine/IMG_6078.jpg',
-  'assets/photos/divine/IMG_6088.jpg',
-  'assets/photos/divine/IMG_6089.jpg',
-  'assets/photos/divine/IMG_6090.jpg',
-  'assets/photos/divine/IMG_6091.jpg',
-  'assets/photos/divine/IMG_6102.jpg',
-  'assets/photos/divine/IMG_6103.jpg',
-  'assets/photos/divine/IMG_6104.jpg',
-  'assets/photos/divine/IMG_6105.jpg',
-  'assets/photos/divine/IMG_6106.jpg',
-  'assets/photos/divine/IMG_6107.jpg',
-  'assets/photos/divine/IMG_6108.jpg',
-  'assets/photos/divine/IMG_6121.jpg',
-  'assets/photos/divine/IMG_6122.jpg',
-  'assets/photos/divine/IMG_6123.jpg',
-  'assets/photos/divine/IMG_6124.jpg',
-  'assets/photos/divine/IMG_6125.jpg',
-  'assets/photos/divine/jml.jpg',
-  'assets/photos/divine/mml.jpg'
-];
+// Gallery tabs → which photo sets they show
+const GALLERY_TABS = {
+  outreach: ['outreach'],
+  football: ['football'],
+  earlier:  ['church', 'divine'],
+};
 
-// Every display photo has a full-resolution twin under assets/photos/full/
-const fullSize = src => src.replace('assets/photos/', 'assets/photos/full/');
+const $  = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Photos used by the compact home-page strip.
-// The church set is used first because those files are the lightest to load.
-const stripImages = [...churchImages];
+// =================== MENU ===================
+function initMenu() {
+  const btn = $('#menu-btn');
+  const menu = $('#menu');
+  if (!btn || !menu) return;
 
-// =================== HEADER NAV (mobile) ===================
-function initNav() {
-  const toggle = document.querySelector('.nav-toggle');
-  const nav = document.querySelector('.nav');
-  if (!toggle || !nav) return;
+  const setOpen = open => {
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.classList.toggle('is-locked', open);
+  };
 
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('nav--open');
-    toggle.setAttribute('aria-expanded', String(open));
-  });
-
-  // Close the menu when a link is tapped or the viewport grows back to desktop
-  nav.addEventListener('click', e => {
-    if (e.target.tagName !== 'A') return;
-    nav.classList.remove('nav--open');
-    toggle.setAttribute('aria-expanded', 'false');
-  });
-
-  window.addEventListener('resize', () => {
-    if (window.innerWidth > 760) {
-      nav.classList.remove('nav--open');
-      toggle.setAttribute('aria-expanded', 'false');
-    }
-  });
+  btn.addEventListener('click', () => setOpen(menu.hidden));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) setOpen(false); });
+  window.addEventListener('resize', () => { if (window.innerWidth >= 1080 && !menu.hidden) setOpen(false); });
 }
 
-// =================== HOME — FULL-PAGE SCROLL SNAP ===================
-// Mandatory snapping only turns on when every panel actually fits on screen.
-// If one is taller than the viewport, mandatory snap would pull the visitor
-// back to the panel's top edge and hide the overflow — so we stay on
-// "proximity", which snaps only when you are already close to an edge.
-function initSnap() {
-  const root = document.documentElement;
-  if (!root.classList.contains('snap')) return;
+// =================== PAGES: rail, active state, reveal ===================
+function initPages() {
+  const pages = $$('.page');
+  const bar = $('#bar');
+  const rail = $('#rail');
+  const video = $('.home-video');
 
-  const panels = document.querySelectorAll('.panel');
-  if (!panels.length) return;
-
-  function measure() {
-    const headerH = document.querySelector('.site-header')?.offsetHeight ?? 0;
-    const available = window.innerHeight - headerH;
-    let allFit = true;
-
-    panels.forEach(panel => {
-      if (panel.scrollHeight > available + 2) allFit = false;
-    });
-
-    root.classList.toggle('snap-mandatory', allFit);
-  }
-
-  // Debounce: resize fires constantly while mobile browser chrome slides away,
-  // and a ResizeObserver can fire repeatedly as images decode.
-  let timer;
-  function remeasure() {
-    clearTimeout(timer);
-    timer = setTimeout(measure, 120);
-  }
-
-  window.addEventListener('resize', remeasure);
-  window.addEventListener('load', remeasure);
-
-  // Panels grow when images decode or webfonts swap in — watch them directly
-  // rather than guessing when layout has settled.
-  if ('ResizeObserver' in window) {
-    const ro = new ResizeObserver(remeasure);
-    panels.forEach(p => ro.observe(p));
-  }
-
-  measure();
-}
-
-// =================== HOME — COMPACT 3-UP STRIP ===================
-function initStrip() {
-  const track = document.getElementById('strip-track');
-  const dotsWrap = document.getElementById('strip-dots');
-  if (!track) return;
-
-  const prevBtn = document.querySelector('.strip-btn--prev');
-  const nextBtn = document.querySelector('.strip-btn--next');
-
-  // Build the slides once
-  const photos = [...stripImages].sort(() => Math.random() - 0.5).slice(0, 12);
-  track.innerHTML = photos
-    .map(src => `<div class="strip-slide"><img src="${src}" alt="" loading="lazy"></div>`)
+  rail.innerHTML = pages
+    .map(p => `<a href="#${p.id}" aria-label="${p.dataset.label}"><span>${p.dataset.label}</span></a>`)
     .join('');
 
-  const slides = Array.from(track.children);
-  let page = 0;
-  let perView = 3;
-  let pageCount = 1;
-  let timer = null;
+  const links = [...$$('a', rail), ...$$('.bar-links a'), ...$$('.menu-list a')];
 
-  function visibleCount() {
-    if (window.innerWidth <= 760) return 1;
-    if (window.innerWidth <= 960) return 2;
-    return 3;
-  }
+  function activate(page) {
+    page.classList.add('is-in');
+    const id = page.id;
+    const light = page.dataset.tone === 'light';
 
-  function render() {
-    perView = visibleCount();
-    pageCount = Math.max(1, Math.ceil(slides.length / perView));
-    page = Math.min(page, pageCount - 1);
+    bar.classList.toggle('is-solid', id !== 'home' && !light);
+    bar.classList.toggle('is-light', light);
+    rail.classList.toggle('is-light', light);
 
-    // Shift by one full viewport width per page
-    const viewport = track.parentElement.clientWidth;
-    const gap = parseFloat(getComputedStyle(track).gap) || 0;
-    track.style.transform = `translateX(-${page * (viewport + gap)}px)`;
+    links.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === `#${id}`));
 
-    dotsWrap.innerHTML = Array.from({ length: pageCount }, (_, i) =>
-      `<button class="strip-dot${i === page ? ' strip-dot--active' : ''}" data-page="${i}" aria-label="Go to page ${i + 1}"></button>`
-    ).join('');
-  }
+    if (history.replaceState) history.replaceState(null, '', id === 'home' ? location.pathname : `#${id}`);
 
-  function goTo(next) {
-    page = ((next % pageCount) + pageCount) % pageCount;
-    render();
-  }
-
-  function restartAuto() {
-    clearInterval(timer);
-    timer = setInterval(() => goTo(page + 1), 5000);
-  }
-
-  prevBtn?.addEventListener('click', () => { goTo(page - 1); restartAuto(); });
-  nextBtn?.addEventListener('click', () => { goTo(page + 1); restartAuto(); });
-
-  dotsWrap.addEventListener('click', e => {
-    const dot = e.target.closest('.strip-dot');
-    if (!dot) return;
-    goTo(parseInt(dot.dataset.page, 10));
-    restartAuto();
-  });
-
-  // Pause the autoplay while the visitor is looking at a photo
-  const viewportEl = track.parentElement;
-  viewportEl.addEventListener('mouseenter', () => clearInterval(timer));
-  viewportEl.addEventListener('mouseleave', restartAuto);
-
-  // Swipe support
-  let touchStartX = null;
-  viewportEl.addEventListener('touchstart', e => {
-    touchStartX = e.touches[0].clientX;
-  }, { passive: true });
-  viewportEl.addEventListener('touchend', e => {
-    if (touchStartX === null) return;
-    const delta = e.changedTouches[0].clientX - touchStartX;
-    touchStartX = null;
-    if (Math.abs(delta) < 50) return;
-    goTo(page + (delta < 0 ? 1 : -1));
-    restartAuto();
-  }, { passive: true });
-
-  window.addEventListener('resize', render);
-
-  render();
-  restartAuto();
-}
-
-// =================== GALLERY CAROUSEL ===================
-function initGallery() {
-  const slides = document.querySelectorAll('.Gallery .slide');
-  if (!slides.length) return;
-
-  const galleries = [churchImages, newDivineImages];
-  const indices = galleries.map(() => 0);
-
-  // Tab switching
-  const tabs = document.querySelectorAll('.gallery-tab');
-  tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      const idx = parseInt(tab.dataset.gallery, 10);
-      tabs.forEach(t => t.classList.remove('gallery-tab--active'));
-      tab.classList.add('gallery-tab--active');
-      slides.forEach(s => s.classList.remove('slide--active'));
-      slides[idx].classList.add('slide--active');
-    });
-  });
-
-  // Prev / next per slide
-  slides.forEach((slide, i) => {
-    const gallery = galleries[i];
-    if (!gallery) return;
-    const img = slide.querySelector('.slide-photo');
-    const counter = slide.querySelector('.slide-counter');
-    const fullLink = slide.querySelector('.slide-full');
-    const prevBtn = slide.querySelector('.slide-btn--prev');
-    const nextBtn = slide.querySelector('.slide-btn--next');
-
-    function changeImage(newIndex, instant) {
-      indices[i] = ((newIndex % gallery.length) + gallery.length) % gallery.length;
-      if (counter) counter.textContent = `${indices[i] + 1} / ${gallery.length}`;
-      if (fullLink) fullLink.href = fullSize(gallery[indices[i]]);
-
-      if (instant) {
-        img.src = gallery[indices[i]];
-        return;
-      }
-      img.style.opacity = '0';
-      setTimeout(() => {
-        img.src = gallery[indices[i]];
-        img.style.opacity = '1';
-      }, 300);
+    // Only play the background video while it can be seen
+    if (video && !reduceMotion) {
+      if (id === 'home') video.play().catch(() => {});
+      else video.pause();
     }
+  }
 
-    changeImage(0, true);
+  if (!('IntersectionObserver' in window)) {
+    pages.forEach(p => p.classList.add('is-in'));
+    return;
+  }
 
-    prevBtn.addEventListener('click', () => changeImage(indices[i] - 1));
-    nextBtn.addEventListener('click', () => changeImage(indices[i] + 1));
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => { if (entry.isIntersecting) activate(entry.target); });
+  }, { threshold: 0.55 });
 
-    let touchStartX = null;
-    slide.addEventListener('touchstart', e => {
-      touchStartX = e.touches[0].clientX;
-    }, { passive: true });
-    slide.addEventListener('touchend', e => {
-      if (touchStartX === null) return;
-      const delta = e.changedTouches[0].clientX - touchStartX;
-      touchStartX = null;
-      if (Math.abs(delta) < 50) return;
-      changeImage(indices[i] + (delta < 0 ? 1 : -1));
-    }, { passive: true });
-  });
+  pages.forEach(p => io.observe(p));
+}
 
-  // Arrow keys move the visible gallery
-  document.addEventListener('keydown', e => {
-    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-    const active = document.querySelector('.Gallery .slide--active');
-    if (!active) return;
-    active.querySelector(e.key === 'ArrowLeft' ? '.slide-btn--prev' : '.slide-btn--next').click();
+// =================== GALLERY REEL ===================
+let currentPhotos = [];
+
+function photosFor(tab) {
+  return GALLERY_TABS[tab].flatMap(key => {
+    const set = PHOTO_SETS[key];
+    return set.files.map(([file, w, h]) => ({
+      full: set.dir + file,
+      thumb: set.thumbs + file,
+      ar: `${w} / ${h}`,
+    }));
   });
 }
 
-// =================== FOOTER YEAR ===================
-function initYear() {
-  const el = document.getElementById('year');
-  if (el) el.textContent = new Date().getFullYear();
+function initGallery() {
+  const reel = $('#reel');
+  if (!reel) return;
+  const tabs = $$('.tabs [role="tab"]');
+
+  function render(tab) {
+    currentPhotos = photosFor(tab);
+    reel.innerHTML = currentPhotos
+      .map((p, i) => `<button type="button" data-i="${i}" aria-label="Open photo ${i + 1} of ${currentPhotos.length}"><img src="${p.thumb}" alt="" loading="lazy" decoding="async" style="--ar:${p.ar}"></button>`)
+      .join('');
+    reel.scrollLeft = 0;
+  }
+
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    if (tab.getAttribute('aria-selected') === 'true') return;
+    tabs.forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+    reel.classList.add('is-swapping');
+    setTimeout(() => { render(tab.dataset.set); reel.classList.remove('is-swapping'); }, reduceMotion ? 0 : 220);
+  }));
+
+  $$('[data-reel]').forEach(btn => btn.addEventListener('click', () => {
+    reel.scrollBy({ left: Number(btn.dataset.reel) * reel.clientWidth * 0.8, behavior: reduceMotion ? 'auto' : 'smooth' });
+  }));
+
+  // Mouse drag to scroll (touch already scrolls natively)
+  let startX = 0, startLeft = 0, dragged = false, down = false;
+  reel.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse') return;
+    down = true; dragged = false;
+    startX = e.clientX; startLeft = reel.scrollLeft;
+  });
+  window.addEventListener('pointermove', e => {
+    if (!down) return;
+    const dx = e.clientX - startX;
+    if (Math.abs(dx) > 5) { dragged = true; reel.classList.add('is-dragging'); }
+    if (dragged) reel.scrollLeft = startLeft - dx;
+  });
+  window.addEventListener('pointerup', () => {
+    down = false;
+    reel.classList.remove('is-dragging');
+  });
+
+  reel.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-i]');
+    if (!btn) return;
+    if (dragged) { dragged = false; return; }
+    openPhoto(Number(btn.dataset.i));
+  });
+
+  render('outreach');
+}
+
+// =================== MODAL: photo lightbox + video ===================
+const modal = { el: null, stage: null, count: null, index: 0, mode: null, opener: null };
+
+function initModal() {
+  modal.el = $('#modal');
+  if (!modal.el) return;
+  modal.stage = $('.modal-stage', modal.el);
+  modal.count = $('.modal-count', modal.el);
+
+  $('.modal-close', modal.el).addEventListener('click', closeModal);
+  $('.modal-step--prev', modal.el).addEventListener('click', () => stepPhoto(-1));
+  $('.modal-step--next', modal.el).addEventListener('click', () => stepPhoto(1));
+  modal.el.addEventListener('click', e => { if (e.target === modal.el || e.target === modal.stage) closeModal(); });
+
+  document.addEventListener('keydown', e => {
+    if (modal.el.hidden) return;
+    if (e.key === 'Escape') closeModal();
+    if (modal.mode === 'photo' && e.key === 'ArrowLeft') stepPhoto(-1);
+    if (modal.mode === 'photo' && e.key === 'ArrowRight') stepPhoto(1);
+  });
+
+  let touchX = null;
+  modal.el.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+  modal.el.addEventListener('touchend', e => {
+    if (touchX === null || modal.mode !== 'photo') return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 50) stepPhoto(dx < 0 ? 1 : -1);
+  }, { passive: true });
+
+  $$('[data-video]').forEach(btn => btn.addEventListener('click', () => openVideo(btn.dataset.video)));
+}
+
+function showModal(mode) {
+  modal.opener = document.activeElement;
+  modal.mode = mode;
+  modal.el.classList.toggle('is-video', mode === 'video');
+  modal.el.hidden = false;
+  document.body.classList.add('is-locked');
+  $('.modal-close', modal.el).focus();
+}
+
+function openPhoto(i) {
+  modal.stage.innerHTML = '<img alt="">';
+  showModal('photo');
+  setPhoto(i);
+}
+
+function setPhoto(i) {
+  const n = currentPhotos.length;
+  modal.index = (i + n) % n;
+  $('img', modal.stage).src = currentPhotos[modal.index].full;
+  modal.count.textContent = `${modal.index + 1} / ${n}`;
+  new Image().src = currentPhotos[(modal.index + 1) % n].full; // warm the next one
+}
+
+function stepPhoto(d) { setPhoto(modal.index + d); }
+
+function openVideo(src) {
+  modal.stage.innerHTML = `<video src="${src}" controls autoplay playsinline poster="assets/video/recap-poster.jpg"></video>`;
+  showModal('video');
+}
+
+function closeModal() {
+  modal.el.hidden = true;
+  modal.stage.innerHTML = '';
+  document.body.classList.remove('is-locked');
+  if (modal.opener) modal.opener.focus();
 }
 
 // =================== INIT ===================
 document.addEventListener('DOMContentLoaded', () => {
-  initNav();
-  initStrip();
-  initSnap();
+  const year = $('#year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  initMenu();
+  initPages();
   initGallery();
-  initYear();
+  initModal();
 });
