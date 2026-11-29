@@ -243,7 +243,7 @@ body.is-locked .bar-name em { color: var(--gold); }
     border: 2px dashed var(--gold);
     animation: spin 14s linear infinite;
 }
-.mini-logo img { width: 78%; animation: bob 4s ease-in-out infinite; }
+.mini-logo img { width: 100%; height: 100%; border-radius: 50%; }
 
 .bar-links { display: none; gap: 4px; }
 .bar-links a {
@@ -428,61 +428,70 @@ body.is-locked .bar-name em { color: var(--gold); }
 
 .home-inner { display: flex; flex-direction: column; align-items: center; }
 
-/* ---- Animated logo ---- */
-.logo-anim {
-    --size: clamp(170px, 34vh, 340px);
+/* ---- Animated crest ---- */
+.crest {
+    --size: clamp(170px, 34vh, 360px);
     position: relative;
     width: var(--size);
     height: var(--size);
     animation: logo-in 1.2s cubic-bezier(.2, .8, .2, 1) both;
 }
-.logo-ring {
+/* slow-turning gold sunburst behind the crest */
+.crest-rays {
+    position: absolute;
+    inset: -22%;
+    border-radius: 50%;
+    background: repeating-conic-gradient(from 0deg, rgba(247, 220, 122, .30) 0deg 5deg, transparent 5deg 15deg);
+    -webkit-mask: radial-gradient(circle, #000 28%, transparent 68%);
+    mask: radial-gradient(circle, #000 28%, transparent 68%);
+    animation: spin 60s linear infinite;
+    z-index: -1;
+}
+.crest-rays::after {
+    content: '';
+    position: absolute;
+    inset: 22%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(247, 220, 122, .45), transparent 65%);
+    animation: pulse 4s ease-in-out infinite;
+}
+.crest-body {
     position: absolute;
     inset: 0;
+    animation: float 7s 1.2s ease-in-out infinite;
+}
+.crest-img {
     width: 100%;
     height: 100%;
-    animation: spin 28s linear infinite;
-}
-.logo-ring text {
-    font-family: var(--body);
-    font-weight: 800;
-    font-size: 19px;
-    letter-spacing: 2px;
-    fill: url(#gold);
-}
-.logo-disc {
-    position: absolute;
-    inset: 15%;
-    border-radius: 50%;
-    overflow: hidden;
-    background: radial-gradient(circle at 38% 30%, #23a865, var(--naija) 40%, var(--forest) 85%);
-    box-shadow:
-        0 0 0 3px var(--gold),
-        0 0 0 7px rgba(227, 179, 65, .18),
-        0 0 60px rgba(227, 179, 65, .35),
-        inset 0 -14px 30px rgba(0, 0, 0, .35);
-    animation: glow 4s ease-in-out infinite;
-}
-.logo-art {
-    position: absolute;
-    inset: 9%;
-    width: 82%;
-    height: 82%;
     object-fit: contain;
-    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .35));
-    animation: art-in 1.4s .35s cubic-bezier(.2, .8, .2, 1) both, bob 5s 1.8s ease-in-out infinite;
+    animation: crest-glow 4s ease-in-out infinite;
 }
-/* light sweep, clipped to the gold artwork */
-.logo-glint {
+/* light sweep, clipped to the crest's shape */
+.crest-glint {
     position: absolute;
-    inset: 9%;
-    -webkit-mask: url(assets/brand/emblem-gold.png) center / contain no-repeat;
-    mask: url(assets/brand/emblem-gold.png) center / contain no-repeat;
-    background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 240, .95) 50%, transparent 65%) no-repeat;
+    inset: 0;
+    -webkit-mask: url(assets/brand/full-640.png) center / contain no-repeat;
+    mask: url(assets/brand/full-640.png) center / contain no-repeat;
+    background: linear-gradient(115deg, transparent 38%, rgba(255, 255, 235, .85) 50%, transparent 62%) no-repeat;
     background-size: 250% 100%;
-    animation: glint 4.5s 1.6s ease-in-out infinite, bob 5s 1.8s ease-in-out infinite;
-    mix-blend-mode: screen;
+    mix-blend-mode: soft-light;
+    animation: glint 5s 1.4s ease-in-out infinite;
 }
+/* twinkling four-point sparkles */
+.spark {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: 26px;
+    height: 26px;
+    margin: -13px 0 0 -13px;
+    background: radial-gradient(circle, #fff 0 18%, var(--gold-hi) 40%, transparent 70%);
+    clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+    opacity: 0;
+    animation: twinkle 3.2s var(--d) ease-in-out infinite;
+    pointer-events: none;
+}
+.spark--sm { width: 16px; height: 16px; margin: -8px 0 0 -8px; }
 
 .home-title {
     margin-top: clamp(12px, 3vh, 30px);
@@ -503,6 +512,11 @@ body.is-locked .bar-name em { color: var(--gold); }
     background-clip: text;
     color: transparent;
     animation: rise .9s .65s cubic-bezier(.2, .8, .2, 1) both, sheen 6s 2s linear infinite;
+}
+
+@media (min-width: 900px) {
+    .home-title { font-size: clamp(48px, 3.2vw + 3vh, 104px); }
+    .home-title span { display: inline-block; }
 }
 
 .home-where {
@@ -1222,17 +1236,17 @@ body.is-locked { overflow: hidden; }
 /* ===================== KEYFRAMES ===================== */
 
 @keyframes spin    { to { transform: rotate(360deg); } }
-@keyframes bob     { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5%); } }
 @keyframes float   { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-14px) rotate(1.5deg); } }
 @keyframes glint   { 0%, 55% { background-position: 150% 0; } 85%, 100% { background-position: -60% 0; } }
-@keyframes glow    { 0%, 100% { box-shadow: 0 0 0 3px var(--gold), 0 0 0 7px rgba(227, 179, 65, .18), 0 0 40px rgba(227, 179, 65, .25), inset 0 -14px 30px rgba(0, 0, 0, .35); }
-                     50%      { box-shadow: 0 0 0 3px var(--gold-hi), 0 0 0 9px rgba(227, 179, 65, .28), 0 0 80px rgba(227, 179, 65, .5), inset 0 -14px 30px rgba(0, 0, 0, .35); } }
 @keyframes logo-in { from { opacity: 0; transform: scale(.6) rotate(-40deg); } to { opacity: 1; transform: none; } }
-@keyframes art-in  { from { opacity: 0; transform: translateY(30%) scale(.8); } to { opacity: 1; transform: none; } }
 @keyframes rise    { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 @keyframes fade    { from { opacity: 0; } to { opacity: 1; } }
 @keyframes sheen   { to { background-position: -200% 0; } }
 @keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes twinkle { 0%, 100% { opacity: 0; transform: scale(.2) rotate(0); } 50% { opacity: 1; transform: scale(1) rotate(90deg); } }
+@keyframes pulse   { 0%, 100% { opacity: .55; transform: scale(.92); } 50% { opacity: 1; transform: scale(1.05); } }
+@keyframes crest-glow { 0%, 100% { filter: drop-shadow(0 12px 24px rgba(0, 0, 0, .45)) drop-shadow(0 0 10px rgba(247, 220, 122, .25)); }
+                        50%      { filter: drop-shadow(0 12px 24px rgba(0, 0, 0, .45)) drop-shadow(0 0 26px rgba(247, 220, 122, .6)); } }
 @keyframes cue     { 0% { opacity: 0; transform: translateY(0); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
 
 /* ===================== SHORT / SMALL SCREENS ===================== */
